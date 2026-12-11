@@ -1,0 +1,11 @@
+# OS / редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Локальные окружения и мусор
+node_modules/
+.env
+*.log
